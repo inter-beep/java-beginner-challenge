@@ -1,0 +1,6 @@
+services:
+  app:
+    build: .
+    command: ["java", "-cp", "/app/out", "de.inter.interview.Main", "/app/input/policies.txt"]
+    volumes:
+      - ./input:/app/input:ro
